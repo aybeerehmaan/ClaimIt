@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "ClaimIt",
+    "slug": "claimit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#022c22"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.claimit.app"
+    },
+    "android": {
+      "package": "com.claimit.app"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
